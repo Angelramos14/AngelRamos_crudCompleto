@@ -1,4 +1,4 @@
-package SystemITR.JosueGuinea2A;
+package SystemITR.AngelRamos2A;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

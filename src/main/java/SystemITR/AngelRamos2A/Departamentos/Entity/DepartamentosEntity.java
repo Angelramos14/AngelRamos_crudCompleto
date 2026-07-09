@@ -1,4 +1,4 @@
-package SystemITR.JosueGuinea2A.Departamentos.Entity;
+package SystemITR.AngelRamos2A.Departamentos.Entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

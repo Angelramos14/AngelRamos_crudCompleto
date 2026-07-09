@@ -1,8 +1,8 @@
-package SystemITR.JosueGuinea2A.Departamentos.Controller;
+package SystemITR.AngelRamos2A.Departamentos.Controller;
 
-import SystemITR.JosueGuinea2A.Departamentos.DTO.DepartamentoDTO;
-import SystemITR.JosueGuinea2A.Departamentos.Service.DepartamentosService;
-import SystemITR.JosueGuinea2A.Response.ApiResponse;
+import SystemITR.AngelRamos2A.Departamentos.DTO.DepartamentoDTO;
+import SystemITR.AngelRamos2A.Departamentos.Service.DepartamentosService;
+import SystemITR.AngelRamos2A.Response.ApiResponse;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -14,6 +14,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/departamentos")
 public class DepartamentoController {
+    /**
+     * Inyectando la capa service sobre el controller
+     */
+    private final DepartamentosService service;
+
+    public DepartamentoController(DepartamentosService service) {
+        this.service = service;
+    }
 
     /**
      * Nuevo recursos : Ingresar información -> POST
@@ -24,12 +32,15 @@ public class DepartamentoController {
     @PostMapping
     public ResponseEntity<ApiResponse<DepartamentoDTO>> nuevoDepartamento(@Valid @RequestBody DepartamentoDTO json){
         try{
-            ApiResponse<DepartamentoDTO> respuesta = new ApiResponse<>(true, "Datos ingresados exitosamente", json);
+            DepartamentoDTO dto = service.nuevoDepartamento(json);
+            ApiResponse<DepartamentoDTO> respuesta = new ApiResponse<>(true, "Datos ingresados exitosamente", dto);
             return ResponseEntity.ok(respuesta);
         }catch (Exception e){
             e.printStackTrace();
             ApiResponse<DepartamentoDTO> respuesta = new ApiResponse<>(false, "El proceso no se pudo completar", json);
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(respuesta);
         }
+
     }
+
 }

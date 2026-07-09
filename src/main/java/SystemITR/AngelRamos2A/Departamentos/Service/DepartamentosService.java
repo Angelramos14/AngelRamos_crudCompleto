@@ -1,8 +1,8 @@
-package SystemITR.JosueGuinea2A.Departamentos.Service;
+package SystemITR.AngelRamos2A.Departamentos.Service;
 
-import SystemITR.JosueGuinea2A.Departamentos.DTO.DepartamentoDTO;
-import SystemITR.JosueGuinea2A.Departamentos.Entity.DepartamentosEntity;
-import SystemITR.JosueGuinea2A.Departamentos.Repository.DepartamentosRepository;
+import SystemITR.AngelRamos2A.Departamentos.DTO.DepartamentoDTO;
+import SystemITR.AngelRamos2A.Departamentos.Entity.DepartamentosEntity;
+import SystemITR.AngelRamos2A.Departamentos.Repository.DepartamentosRepository;
 import jakarta.validation.Valid;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;

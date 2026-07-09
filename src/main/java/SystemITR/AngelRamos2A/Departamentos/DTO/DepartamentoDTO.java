@@ -1,7 +1,6 @@
-package SystemITR.JosueGuinea2A.Departamentos.DTO;
+package SystemITR.AngelRamos2A.Departamentos.DTO;
 
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 

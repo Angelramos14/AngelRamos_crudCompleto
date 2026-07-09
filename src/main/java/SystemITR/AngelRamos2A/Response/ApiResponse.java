@@ -1,6 +1,5 @@
-package SystemITR.JosueGuinea2A.Response;
+package SystemITR.AngelRamos2A.Response;
 
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
